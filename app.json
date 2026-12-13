@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "c625ba93-b8d4-45be-9083-2f9d81f86040"
+      }
+    },
+    "owner": "sawzw",
+    "android": {
+      "package": "com.sawzw.m2activity07objectplacement"
+    }
+  }
+}
